@@ -37,7 +37,7 @@ requests
 BeautifulSoup
 
 Installation
-git clone https://github.com/yourusername/sql-injection-scanner-lab.git
+git clone https://github.com/kurtystorm/sql-injection-scanner-lab.git
 cd sql-injection-scanner-lab
 pip install -r requirements.txt
 
